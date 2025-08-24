@@ -204,7 +204,7 @@ export class AdminLayout {
   );
   public readonly showNav = signal<boolean>(true);
   public readonly userResource = rxResource({
-    loader: () => this.authService.profile(),
+    stream: () => this.authService.profile(),
     defaultValue: { response: '', usuario: {} },
   });
 
